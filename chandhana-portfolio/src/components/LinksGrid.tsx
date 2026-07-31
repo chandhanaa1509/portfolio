@@ -21,7 +21,7 @@ const links = [
   },
   {
     label: "Resume",
-    sub: "Download Resume",
+    sub: "Download my latest resume",
     href: profile.resumeUrl,
     icon: FileDown,
     accent: "lavender" as const,
@@ -38,10 +38,9 @@ export default function LinksGrid() {
           accent={accent}
           as="a"
           href={href}
-          download={download}
-          target={download ? undefined : "_blank"}
-          rel={download ? undefined : "noopener noreferrer"}
           className="group"
+          download={download}
+          target={download ? "_self" : "_blank"}
         >
           <div className="flex items-start justify-between mb-6">
             <div className="w-12 h-12 rounded-2xl bg-white/70 flex items-center justify-center">
@@ -55,7 +54,7 @@ export default function LinksGrid() {
             )}
           </div>
 
-          <h3 className="font-display text-2xl text-plum font-semibold">
+          <h3 className="font-display text-2xl font-semibold text-plum">
             {label}
           </h3>
 

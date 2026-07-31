@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { ReactNode, AnchorHTMLAttributes } from "react";
 import { Accent, accentBg, accentBorder } from "../data/accents";
 
 type CardProps = {
@@ -7,14 +7,39 @@ type CardProps = {
   children: ReactNode;
   as?: "div" | "a";
   href?: string;
-};
+} & AnchorHTMLAttributes<HTMLAnchorElement>;
 
-export default function Card({ accent = "lavender", className = "", children, as = "div", href }: CardProps) {
-  const base = `grain-card hover-lift rounded-4xl border ${accentBorder[accent]} ${accentBg[accent]} shadow-card p-6 sm:p-7 ${className}`;
+export default function Card({
+  accent = "lavender",
+  className = "",
+  children,
+  as = "div",
+  href,
+  ...anchorProps
+}: CardProps) {
+  const base = `
+    grain-card
+    hover-lift
+    rounded-4xl
+    border
+    ${accentBorder[accent]}
+    ${accentBg[accent]}
+    shadow-card
+    p-6
+    sm:p-7
+    w-full
+    ${className}
+  `;
 
   if (as === "a" && href) {
     return (
-      <a href={href} target="_blank" rel="noopener noreferrer" className={`block ${base}`}>
+      <a
+        href={href}
+        className={`block ${base}`}
+        target={anchorProps.target ?? "_blank"}
+        rel={anchorProps.rel ?? "noopener noreferrer"}
+        {...anchorProps}
+      >
         {children}
       </a>
     );

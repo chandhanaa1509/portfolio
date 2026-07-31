@@ -10,19 +10,15 @@ export default function Projects() {
       <SectionHeading eyebrow="Selected Work" title="Projects" />
 
       <div className="flex flex-col gap-6">
-
         {projects.map((project) => (
           <Card
             key={project.title}
             accent={project.accent}
             as="a"
             href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
             className="group"
           >
             <div className="flex justify-between items-start mb-4">
-
               <div>
                 <h2 className="font-display text-3xl font-semibold text-plum">
                   {project.title}
@@ -33,8 +29,7 @@ export default function Projects() {
                 </p>
               </div>
 
-              <ArrowUpRight className="w-6 h-6 text-plum-soft group-hover:opacity-100 opacity-60" />
-
+              <ArrowUpRight className="w-6 h-6 text-plum-soft opacity-60 group-hover:opacity-100" />
             </div>
 
             <p className="leading-8 text-plum-soft mb-6">
@@ -42,7 +37,6 @@ export default function Projects() {
             </p>
 
             <div className="flex flex-wrap gap-2">
-
               {project.tech.map((tech) => (
                 <span
                   key={tech}
@@ -51,12 +45,9 @@ export default function Projects() {
                   {tech}
                 </span>
               ))}
-
             </div>
-
           </Card>
         ))}
-
       </div>
     </section>
   );
