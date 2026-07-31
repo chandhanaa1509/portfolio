@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-plum font-body antialiased;
+    background-image: radial-gradient(circle at 1px 1px, rgba(51, 42, 61, 0.05) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  ::selection {
+    background-color: #d9c7f0;
+    color: #332a3d;
+  }
+
+  a {
+    @apply outline-none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply ring-2 ring-violet-deep ring-offset-2 ring-offset-cream rounded-lg;
+  }
+}
+
+@layer utilities {
+  .grain-card {
+    position: relative;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hover-lift {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .hover-lift:hover {
+      transform: translateY(-4px) rotate(-0.15deg);
+    }
+  }
+}
