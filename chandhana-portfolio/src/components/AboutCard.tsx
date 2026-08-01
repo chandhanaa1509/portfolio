@@ -8,8 +8,7 @@ export default function AboutCard() {
         About Me
       </p>
       <p className="font-body text-base sm:text-lg text-plum-soft leading-relaxed">
-        {profile.about1}<br/>
-        {profile.about2}
+        {profile.about}
       </p>
     </Card>
   );

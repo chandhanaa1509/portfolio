@@ -29,7 +29,12 @@ export default function Projects() {
                 </p>
               </div>
 
-              <ArrowUpRight className="w-6 h-6 text-plum-soft opacity-60 group-hover:opacity-100" />
+              <div className="flex items-center gap-1 text-plum-soft opacity-70 group-hover:opacity-100 transition-opacity">
+                <span className="font-body text-sm underline underline-offset-2">
+                  Open
+                </span>
+                <ArrowUpRight className="w-5 h-5" />
+              </div>
             </div>
 
             <p className="leading-8 text-plum-soft mb-6">

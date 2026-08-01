@@ -42,7 +42,12 @@ export default function LinksGrid() {
               <Icon className="w-5 h-5 text-plum" />
             </div>
 
-            <ArrowUpRight className="w-5 h-5 text-plum-soft opacity-60 group-hover:opacity-100 transition" />
+              <div className="flex items-center gap-1 text-plum-soft opacity-70 group-hover:opacity-100 transition-opacity">
+                <span className="font-body text-sm underline underline-offset-2">
+                  Open
+                </span>
+                <ArrowUpRight className="w-5 h-5" />
+              </div>
           </div>
 
           <h3 className="font-display text-2xl font-semibold text-plum">

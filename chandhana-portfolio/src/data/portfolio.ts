@@ -13,10 +13,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/chandhana-a-484575327",
 
   resumeUrl: `${import.meta.env.BASE_URL}assets/resume.pdf`,
-  about1:
-    "I'm a Computer Science student passionate about building scalable, user-focused software. I enjoy developing full-stack applications, SaaS platforms, and AI-powered solutions using Java, Spring Boot, React, SQL, MongoDB, REST APIs, and modern AI technologies such as RAG, LLMs, and prompt engineering. I believe in building products that are reliable, intuitive, and designed with both users and scalability in mind.",
-  about2:  
-    "I'm currently exploring machine learning, generative AI, and system design while continuously strengthening my software engineering and product management skills. I value clean architecture, maintainable code, thoughtful product thinking, collaboration, and continuous learning, and I'm always excited to take on new challenges and build impactful software.",
+  about:
+    "Computer Science Engineering student with hands-on experience building Java backend and full-stack applications using SpringBoot, React, MongoDB, and RESTful APIs. Strong foundation in Data Structures & Algorithms, Object-Oriented Program-ming, DBMS, Operating Systems, and Software Engineering. Passionate about designing scalable, high-quality software, solvingcomplex engineering problems, and building reliable backend systems, with experience integrating AI capabilities using LargeLanguage Models (LLMs) and Retrieval-Augmented Generation (RAG)."
 };
 
 export type Project = {
@@ -144,27 +142,26 @@ export const education: EducationItem[] = [
 export type Certification = {
   title: string;
   issuer: string;
-  
+  description: string;
   link: string;
 };
 
 
 export const certifications: Certification[] = [
   {
-    title: "Add your certification title",
-    issuer: "Issuing organization",
-    link: "/assets/certs/certificate-1.pdf",
+    title: "BCG X Data Science Job Simulation",
+    issuer: "Forage",
+    description:
+      "Completed a virtual job simulation involving data exploration, feature engineering, predictive analytics, and communicating business insights.",
+    link: `${import.meta.env.BASE_URL}assets/certs/forage-ds.pdf`,
   },
   {
-    title: "Add your certification title",
-    issuer: "Issuing organization",
-    link: "/assets/certs/certificate-2.pdf",
+    title: "Microsoft Power BI",
+    issuer: "Simplilearn",
+    description:"Completed hands-on training covering data visualization, dashboards, Power Query, DAX, data modeling, and business intelligence reporting.",
+    link: `${import.meta.env.BASE_URL}assets/certs/powerbi_cert.pdf`,
   },
-  {
-    title: "Add your certification title",
-    issuer: "Issuing organization",
-    link: "/assets/certs/certificate-3.pdf",
-  },
+
 ];
 
 export type InvolvementItem = {
@@ -177,19 +174,19 @@ export const involvement: InvolvementItem[] = [
   {
     label: "Hackathons",
     description:
-      "Built AI-powered and full-stack apps under time pressure, rapidly translating problem statements into functional MVPs with Java, Spring Boot, React, and LLM tech. Shortlisted for the Smart India Hackathon (SIH).",
+      "Developed AI-powered and full-stack applications in time-constrained hackathons, working across backend, frontend, databases, and APIs. Shortlisted for the Smart India Hackathon (SIH) for building an AI-driven solution to address a real-world problem.",
     accent: "lavender",
   },
   {
     label: "Leadership",
     description:
-      "Organized college technical events and the annual cultural fest — leading cross-functional student teams through timelines, stakeholder communication, and logistics for large-scale events.",
+      "Organized Data Whiz, a coding competition for 75+ participants during SSN's technical fest Invente. Coordinated 12+ events for the college cultural fest, leading student teams, managing logistics, scheduling, and ensuring smooth event execution.",
     accent: "peach",
   },
   {
     label: "Community",
     description:
-      "Active NSS volunteer contributing to community service initiatives, strengthening teamwork, leadership, and communication through social outreach programs.",
+      "Contributed 80+ hours as an active NSS volunteer through beach clean-up drives, tree plantationcampaigns, environmental awareness meetings, and public outreach initiatives promoting pollution reduction and sustainablepractices. Strengthened leadership, teamwork, communication, and community engagement while working across diverse volunteer groups.",
     accent: "mint",
   },
 ];

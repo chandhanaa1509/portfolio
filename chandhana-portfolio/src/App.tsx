@@ -21,11 +21,11 @@ export default function App() {
 
         <Projects />
 
+        <Certifications />
+
         <Skills />
 
         <Education />
-
-        {/*<Certifications /> */}
 
         <Involvement />
 
