@@ -12,7 +12,7 @@ export const profile = {
 
   linkedin: "https://www.linkedin.com/in/chandhana-a-484575327",
 
-  resumeUrl: "/assets/resume.pdf",
+  resumeUrl: "./assets/resume.pdf",
   about1:
     "I'm a Computer Science student passionate about building scalable, user-focused software. I enjoy developing full-stack applications, SaaS platforms, and AI-powered solutions using Java, Spring Boot, React, SQL, MongoDB, REST APIs, and modern AI technologies such as RAG, LLMs, and prompt engineering. I believe in building products that are reliable, intuitive, and designed with both users and scalability in mind.",
   about2:  
